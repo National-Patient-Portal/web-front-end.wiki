@@ -1,0 +1,1 @@
+### # We had decided to use Flutter for our project, but we have changed our decision. Now, we will use React Native for the mobile application.
